@@ -2,6 +2,10 @@
 
 ![Preview](.github/assets/preview.png)
 
+The color of a site name shows your ranking: gold is pinned, green is raised, coral is lowered, red is blocked.
+
+Requirements: Chrome 111, Firefox 121, Safari 16.2 or later. The theme covers the home page and search: web, images, videos, news and podcasts. Kagi does not load custom CSS on its other pages.
+
 ## Usage
 
 Simply copy the contents of [kagi.css](https://github.com/snqn/kagi.css/blob/main/kagi.css) to your Kagi Appearance custom CSS settings:
@@ -10,6 +14,15 @@ Simply copy the contents of [kagi.css](https://github.com/snqn/kagi.css/blob/mai
 2. paste the file contents
 3. "Save Changes"
 4. enjoy
+
+The Kagi theme setting selects the [snqn v1.0.0](https://github.com/snqn/snqn#palette) theme:
+
+| Kagi theme     | snqn theme                                |
+| :------------- | :---------------------------------------- |
+| Dark           | Dark                                      |
+| Moon Dark      | OLED                                      |
+| Light          | Light                                     |
+| System Default | Light or Dark, from the system color mode |
 
 ## Thanks to
 
